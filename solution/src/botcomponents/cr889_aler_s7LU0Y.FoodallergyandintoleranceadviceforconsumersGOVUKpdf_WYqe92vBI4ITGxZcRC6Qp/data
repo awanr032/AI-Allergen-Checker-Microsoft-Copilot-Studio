@@ -1,0 +1,5 @@
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointKnowledgeSource
+  siteUrl: https://your-tenant.sharepoint.com/Shared%20Documents/Food%20allergy%20and%20intolerance%20advice%20for%20consumers%20-%20GOV.UK.pdf
+  targetKind: File

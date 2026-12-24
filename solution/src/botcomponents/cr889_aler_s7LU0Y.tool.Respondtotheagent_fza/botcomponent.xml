@@ -1,0 +1,10 @@
+<botcomponent schemaname="cr889_aler_s7LU0Y.tool.Respondtotheagent_fza">
+  <componenttype>9</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>Respond to the agent</name>
+  <parentbotid>
+    <schemaname>cr889_aler_s7LU0Y</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

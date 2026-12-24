@@ -1,0 +1,5 @@
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointKnowledgeSource
+  siteUrl: https://your-tenant.sharepoint.com/Shared%20Documents/Introduction%20to%20allergen%20labelling%20for%20PPDS%20food%20-%20GOV.UK.pdf
+  targetKind: File

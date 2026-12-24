@@ -1,0 +1,19 @@
+kind: WorkflowTool
+workflowId: c8e3a618-0b37-8db5-3732-676b989bb3e9
+toolInputs:
+  - name: text
+    displayName: Text1
+    description: Restaurant
+
+  - name: text_1
+    displayName: Text2
+    description: Dish
+
+toolOutputs:
+  - name: result
+    displayName: Result
+
+connectionProperties:
+  $kind: ConnectionProperties
+  diagnostics:
+  mode: Invoker

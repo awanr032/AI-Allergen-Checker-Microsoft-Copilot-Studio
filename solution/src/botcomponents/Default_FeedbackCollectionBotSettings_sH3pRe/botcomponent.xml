@@ -1,0 +1,10 @@
+<botcomponent schemaname="Default_FeedbackCollectionBotSettings_sH3pRe">
+  <componenttype>18</componenttype>
+  <iscustomizable>0</iscustomizable>
+  <name>Feedback</name>
+  <parentbotid>
+    <schemaname>cr889_aler_s7LU0Y</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

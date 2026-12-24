@@ -1,0 +1,16 @@
+restaurant,dish,ingredients,declared_allergens,online_description
+Pizza House,Margherita,tomato; mozzarella; basil; almond,milk,"Classic pizza, nut-free"
+Pizza House,Pepperoni,wheat flour; pork pepperoni; tomato; mozzarella,gluten; milk,Spicy pepperoni pizza
+Pizza House,Garlic Bread,wheat flour; butter; garlic; sesame seeds,gluten; milk,Garlic bread with herbs
+Pizza House,Veggie Supreme,wheat flour; tomato; mozzarella; peppers; onion,gluten; milk,Vegetable pizza
+Pizza House,Vegan Pizza,wheat flour; tomato; vegan cheese; peppers,gluten,Plant-based pizza
+Green Corner Cafe,Avocado Toast,sourdough bread; avocado; egg; lemon,gluten; eggs,Avocado on toasted sourdough
+Green Corner Cafe,Houmous Wrap,wheat tortilla; chickpeas; tahini; sesame seeds,gluten; sesame,Houmous wrap
+Green Corner Cafe,Cheese Scone,wheat flour; butter; milk; cheddar,gluten; milk; eggs,Warm cheese scone
+Green Corner Cafe,Lentil Soup,lentils; carrot; onion; celery; wheat flour,celery,Lentil and vegetable soup
+Green Corner Cafe,Fruit Salad,apple; banana; orange,none,Fresh seasonal fruit
+Harbour Grill,Fish and Chips,cod; wheat flour; potato; sunflower oil,fish; gluten,Battered cod and chips
+Harbour Grill,Chicken Wrap,chicken; wheat tortilla; mayonnaise; mustard,gluten; mustard,Chicken and mayo wrap
+Harbour Grill,Prawn Salad,prawns; lettuce; cucumber; mayonnaise,crustaceans; eggs,Prawn salad
+Harbour Grill,Beef Burger,beef; wheat flour; sesame seeds; cheddar,gluten; milk; sesame,Beef burger with cheese
+Harbour Grill,Mushroom Risotto,rice; mushrooms; parmesan; butter,milk,Creamy mushroom risotto

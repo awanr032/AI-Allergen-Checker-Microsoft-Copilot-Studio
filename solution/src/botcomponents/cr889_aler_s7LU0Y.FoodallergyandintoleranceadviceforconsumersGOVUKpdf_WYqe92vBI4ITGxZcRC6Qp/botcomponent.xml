@@ -1,0 +1,11 @@
+<botcomponent schemaname="cr889_aler_s7LU0Y.FoodallergyandintoleranceadviceforconsumersGOVUKpdf_WYqe92vBI4ITGxZcRC6Qp">
+  <componenttype>16</componenttype>
+  <description>This knowledge source provides information found in Food allergy and intolerance advice for consumers - GOV.UK.pdf SharePoint.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Food allergy and intolerance advice for consumers - GOV.UK.pdf</name>
+  <parentbotid>
+    <schemaname>cr889_aler_s7LU0Y</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>
